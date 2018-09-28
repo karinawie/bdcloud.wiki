@@ -1,6 +1,6 @@
 ### Comando utilizado para executar o pgbench: 
 
-$ pgbench -t 100 -c 5 -S  dbtest -U postgres -n  >> resultado.txt
+$ pgbench -t 100 -c 5 -S  bdpgbench -U postgres -n  >> resultado.txt
 
 A explicação do comando é a seguinte:
 * -t -> número de transações
